@@ -1,0 +1,224 @@
+{
+  "locale": {
+    "en": "EN",
+    "bn": "BN"
+  },
+  "auth": {
+    "welcomeBack": "WELCOME BACK",
+    "welcome": "WELCOME",
+    "signIn": "Sign in",
+    "signInSubtitle": "Access your culinary control center",
+    "email": "Email",
+    "password": "Password",
+    "signingIn": "Signing in...",
+    "signInCTA": "Enter Nebula",
+    "noAccount": "New to Nebula?",
+    "createAccount": "Create account",
+    "createAccountSubtitle": "Assemble your dream mess in minutes",
+    "fullName": "Full name",
+    "confirmPassword": "Confirm password",
+    "creating": "Launching...",
+    "createAccountCTA": "Launch Nebula",
+    "haveAccount": "Already piloting a mess?"
+  },
+  "landing": {
+    "badge": "FUTURE OF MEALS",
+    "signin": "Sign in",
+    "headline": "Synchronize meals, markets and money in one luminous hub",
+    "subheadline": "Nebula Mess fuses automation, transparency and a touch of sci‑fi elegance to keep every mess aligned, paid and well fed.",
+    "ctaPrimary": "Create your mess",
+    "ctaSecondary": "Preview dashboard",
+    "features": [
+      "Real-time meal rate intelligence",
+      "Fixed costs, utilities and rent fully automated",
+      "Market schedules tailored to every member",
+      "Insightful monthly reports ready to export"
+    ],
+    "preview": {
+      "title": "Mission control snapshot",
+      "subtitle": "Designed for clarity, built for action.",
+      "mealRate": {
+        "label": "Current meal rate",
+        "value": "৳ 78.60",
+        "delta": "+5.4% week over week"
+      },
+      "expenses": "Total expenses",
+      "meals": "Total meals",
+      "notifications": "Active notifications",
+      "notificationItems": [
+        "Rent transfer reminder for Orion",
+        "Market duty: Vega on 12 Oct",
+        "Meal window locked 15-18 Oct"
+      ]
+    }
+  },
+  "dashboard": {
+    "title": "Command console",
+    "createMessTitle": "Spin up your mess",
+    "createMessSubtitle": "Name your mess, choose a language and invite your crew. You will become the manager by default.",
+    "alreadyInvited": "Already received an invite?",
+    "refreshLink": "Refresh and accept it",
+    "refresh": "Refresh",
+    "signOut": "Sign out",
+    "metrics": {
+      "mealRate": "Meal rate",
+      "mealRateHint": "Expenses ÷ meals",
+      "expenses": "Expenses",
+      "expensesHint": "Total logged spend",
+      "meals": "Meals",
+      "mealsHint": "Meals across members",
+      "fixed": "Fixed costs",
+      "fixedHint": "Rent & utilities"
+    },
+    "chartTitle": "Meal rate orbit",
+    "chartEmpty": "Log meals and expenses to see the trajectory.",
+    "notificationsTitle": "Signals & reminders",
+    "expensesTitle": "Latest expenses",
+    "expensesEmpty": "No expenses logged yet.",
+    "mealActivityTitle": "Meal activity",
+    "mealsEmpty": "Meal entries will appear as soon as members log them.",
+    "logExpense": "Log an expense",
+    "logMeal": "Log meals",
+    "mealRate": "Meal rate",
+    "manager": {
+      "title": "Manager operations",
+      "caption": "Invite members, lock meal windows, allocate market runs and generate reports.",
+      "badge": "Manager",
+      "invite": "Send invite",
+      "mealRestriction": "Restrict meal window",
+      "transfer": "Transfer manager role",
+      "fixedCosts": "Fixed cost ledger",
+      "marketDates": "Market schedules",
+      "reports": "Monthly report"
+    },
+    "mealTable": {
+      "member": "Member",
+      "date": "Date",
+      "count": "Meals"
+    }
+  },
+  "forms": {
+    "createMess": {
+      "name": "Mess name",
+      "language": "Language",
+      "placeholder": "e.g. Orion Mess",
+      "submit": "Create mess",
+      "creating": "Creating...",
+      "success": "Mess created — invite your crew!",
+      "errors": {
+        "auth": "Sign in to continue",
+        "generic": "Could not create mess. Try again."
+      }
+    },
+    "inviteMember": {
+      "email": "Member email",
+      "placeholder": "member@example.com",
+      "submit": "Send invite",
+      "sending": "Sending...",
+      "success": "Invite queued",
+      "errors": {
+        "auth": "Only managers can invite",
+        "generic": "Failed to send invite"
+      }
+    },
+    "fixedCosts": {
+      "manager": "Manager",
+      "member": "Member",
+      "rent": "Rent",
+      "utilities": "Utilities",
+      "maid": "Maid",
+      "others": "Other",
+      "submit": "Save costs",
+      "saving": "Saving...",
+      "success": "Fixed costs updated",
+      "errors": {
+        "auth": "Only managers can edit costs",
+        "generic": "Update failed"
+      }
+    },
+    "mealRestriction": {
+      "start": "Start date",
+      "end": "End date",
+      "submit": "Update window",
+      "saving": "Updating...",
+      "successSet": "Meal window restricted",
+      "successCleared": "Meal window reopened",
+      "errors": {
+        "auth": "Only managers can restrict meals",
+        "generic": "Unable to update restriction"
+      }
+    },
+    "marketDates": {
+      "label": "Market duty for {name}",
+      "placeholder": "2025-10-12\n2025-10-26",
+      "hint": "Enter one date per line or separate with commas.",
+      "submit": "Assign dates",
+      "saving": "Assigning...",
+      "success": "Market schedule updated",
+      "errors": {
+        "auth": "Only managers can assign dates",
+        "generic": "Could not update market schedule"
+      }
+    },
+    "expense": {
+      "amount": "Amount",
+      "category": "Category",
+      "date": "Date",
+      "note": "Note",
+      "placeholder": "Optional memo",
+      "submit": "Log expense",
+      "saving": "Logging...",
+      "success": "Expense logged",
+      "errors": {
+        "auth": "Sign in to log expense",
+        "generic": "Failed to log expense"
+      }
+    },
+    "meals": {
+      "date": "Date",
+      "count": "Meal count",
+      "submit": "Save meals",
+      "saving": "Saving...",
+      "success": "Meals updated",
+      "restrictedHint": "Meals are locked between {start} and {end}.",
+      "errors": {
+        "auth": "Sign in to log meals",
+        "generic": "Failed to update meals",
+        "restricted": "Meals are locked for this date"
+      }
+    },
+    "transferManager": {
+      "label": "Select new manager",
+      "placeholder": "Choose member",
+      "submit": "Transfer role",
+      "transferring": "Transferring...",
+      "success": "Manager role transferred",
+      "noMembers": "Invite at least one member before transferring.",
+      "errors": {
+        "auth": "Only managers can transfer",
+        "generic": "Transfer failed"
+      }
+    }
+  },
+  "notifications": {
+    "placeholder": "Add reminder or signal",
+    "add": "Create",
+    "adding": "Creating...",
+    "success": "Notification queued",
+    "error": "Could not create notification",
+    "empty": "No reminders yet.",
+    "due": "Due {date}"
+  },
+  "reports": {
+    "month": "Month",
+    "generate": "Generate report",
+    "generating": "Generating...",
+    "success": "Report generated",
+    "error": "Could not generate report",
+    "summary": "Report for {month}",
+    "totalMeals": "Total meals",
+    "totalExpenses": "Total expenses",
+    "mealRate": "Meal rate",
+    "generatedAt": "Generated at"
+  }
+}
